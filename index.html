@@ -1,9 +1,41 @@
 <html>
     <head>
         <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     </head>
     <body>
-        <h1>index.html</h1>
+        <div class="controls">
+            <input type="color" id="colorPicker">
+            <select name="scheme-type" id="scheme-type">
+                <option>Monochrome</option>
+                <option>Monochrome-light</option>
+                <option>Monochrome-dark</option>
+                <option>Analogic</option>
+                <option>Complement</option>
+                <option>Analogic-complement</option>
+                <option>Triad</option>
+                <option>Quad</option>
+            </select>
+            <button id="generate">Get color scheme</button>
+        </div>
+        <main>
+            <div class="color-row">
+                <div class="colorScheme" id="div1"></div>
+                <div class="colorScheme" id="div2"></div>
+                <div class="colorScheme" id="div3"></div>
+                <div class="colorScheme" id="div4"></div>
+                <div class="colorScheme" id="div5"></div>
+            </div>
+            <div class="hex-row">
+                <p> # </p>
+                <p> # </p>
+                <p> # </p>
+                <p> # </p>
+                <p> # </p>
+            </div>
+        </main>
         <script src="index.js"></script>
     </body>
 </html>

@@ -1,4 +1,72 @@
 html, body {
     margin: 0;
+    padding: 5em;
+    font-family: 'Inter', sans-serif;
+}
+
+.colorScheme {
+    width: 100px;
+    height: 400px;
+}
+
+#div1 {
+    background-color: red;
+}
+#div2 {
+    background-color: green;
+}
+#div3 {
+    background-color: blue;
+}
+#div4 {
+    background-color: yellow;
+}
+#div5 {
+    background-color: orange;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1em;
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 3em;
+    gap: 10em;
+}
+
+#scheme-type, button {
+    padding: 1em;
+    background-color: #fff;
+    border: 1px solid #D1D5DB;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#colorPicker {
+    width: 80px;
+    height: 50px;
+    background-color: #fff;
+    border: 1px solid #D1D5DB;
+    cursor: pointer;
+    border-radius: 5px;
     padding: 0;
+
+}
+.color-row,
+.hex-row {
+    display: flex;
+    justify-content: center;
+    gap: 0;
+}
+
+.hex-row p {
+    display: block;
+    margin: 0;
+    width: 100px;
+    text-align: center;
 }
