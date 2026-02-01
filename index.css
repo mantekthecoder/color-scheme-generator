@@ -7,22 +7,23 @@ html, body {
 .colorScheme {
     width: 100px;
     height: 400px;
+    cursor: pointer;
 }
 
 #div1 {
-    background-color: red;
+    background-color: #D3D3D3;
 }
 #div2 {
-    background-color: green;
+    background-color: #D3D3D3;
 }
 #div3 {
-    background-color: blue;
+    background-color: #D3D3D3;
 }
 #div4 {
-    background-color: yellow;
+    background-color: #D3D3D3;
 }
 #div5 {
-    background-color: orange;
+    background-color: #D3D3D3;
 }
 
 main {
@@ -69,4 +70,5 @@ main {
     margin: 0;
     width: 100px;
     text-align: center;
+    cursor: pointer;
 }
